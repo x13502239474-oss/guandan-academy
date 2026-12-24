@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+:root {
+  --felt-deep: #092c1e;
+  --felt-mid: #10452f;
+  --felt-light: #185c3f;
+  --gold-accent: #f59e0b;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  min-height: 100dvh;
+  background-color: #f4f5f3;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.felt-surface {
+  background: radial-gradient(ellipse at 50% 35%, #1a6345 0%, #10442e 52%, #08281b 100%);
+}
+
+.felt-banner {
+  background: linear-gradient(135deg, #0d3b26 0%, #145338 58%, #0a2e1f 100%);
+}
+
+.safe-pt {
+  padding-top: max(0.75rem, var(--safe-top));
+}
+
+.safe-pb {
+  padding-bottom: max(0.5rem, var(--safe-bottom));
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes cardPop {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.92);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-card-pop {
+  animation: cardPop 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes bombPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.55);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(245, 158, 11, 0);
+  }
+}
+
+.animate-bomb-pulse {
+  animation: bombPulse 1.4s ease-in-out infinite;
+}
