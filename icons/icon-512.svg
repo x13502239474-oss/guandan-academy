@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#145338"/>
+      <stop offset="100%" stop-color="#08281b"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <rect x="118" y="72" width="276" height="368" rx="34" fill="#ffffff" stroke="url(#gold)" stroke-width="12"/>
+  <text x="154" y="164" font-family="system-ui, sans-serif" font-size="74" font-weight="800" fill="#dc2626">2</text>
+  <path d="M256 330 C208 290, 170 256, 170 214 C170 184, 194 162, 222 162 C238 162, 250 170, 256 184 C262 170, 274 162, 290 162 C318 162, 342 184, 342 214 C342 256, 304 290, 256 330 Z" fill="#dc2626"/>
+  <rect x="160" y="358" width="192" height="52" rx="26" fill="url(#gold)"/>
+  <text x="256" y="394" text-anchor="middle" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="#451a03">掼蛋学院</text>
+</svg>
